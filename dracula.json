@@ -1,0 +1,59 @@
+{
+  "name": "Dracula",
+  "base": "winc-night",
+  "dark": true,
+  "tintedTab": true,
+  "colors": {
+    "frame": "#3A3D4C",
+    "card": "#282A36",
+    "popup": "#282A36",
+    "text": "#F8F8F2",
+    "textMuted": "#F8F8F2",
+    "textDim": "#939DBD",
+    "accent": "#BD93F9",
+    "accentFill": "#6272A4",
+    "selection": "#44475A",
+    "error": "#FF5555",
+    "warning": "#F1FA8C",
+    "gutter": {
+      "normal": "#A3A5BA",
+      "current": "#FF79C6"
+    },
+    "git": {
+      "modified": "#8BE9FD",
+      "added": "#50FA7B",
+      "deleted": "#FF5555",
+      "conflict": "#F1FA8C"
+    },
+    "syntax": {
+      "text": "#F8F8F2",
+      "keyword": "#FF79C6",
+      "type": "#8BE9FD",
+      "string": "#F1FA8C",
+      "number": "#BD93F9",
+      "comment": "#6272A4",
+      "function": "#50FA7B",
+      "decorator": "#F1FA8C",
+      "property": "#69FF94",
+      "interpolation": "#FF79C6"
+    },
+    "ansi": {
+      "black": "#21222C",
+      "red": "#FF5555",
+      "green": "#50FA7B",
+      "yellow": "#F1FA8C",
+      "blue": "#BD93F9",
+      "magenta": "#FF79C6",
+      "cyan": "#8BE9FD",
+      "white": "#F8F8F2",
+      "brightBlack": "#6272A4",
+      "brightRed": "#FF6E6E",
+      "brightGreen": "#69FF94",
+      "brightYellow": "#FFFFA5",
+      "brightBlue": "#D6ACFF",
+      "brightMagenta": "#FF92DF",
+      "brightCyan": "#A4FFFF",
+      "brightWhite": "#FFFFFF"
+    }
+  }
+}
