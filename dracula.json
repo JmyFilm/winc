@@ -23,7 +23,13 @@
       "modified": "#8BE9FD",
       "added": "#50FA7B",
       "deleted": "#FF5555",
-      "conflict": "#F1FA8C"
+      "conflict": "#F1FA8C",
+      "untracked": "#A4FFFF"
+    },
+    "diff": {
+      "modified": "#8BE9FD",
+      "added": "#69FF94",
+      "deleted": "#FF6E6E"
     },
     "syntax": {
       "text": "#F8F8F2",
@@ -35,7 +41,17 @@
       "function": "#50FA7B",
       "decorator": "#F1FA8C",
       "property": "#69FF94",
-      "interpolation": "#FF79C6"
+      "interpolation": "#FF79C6",
+      "variable": "#F8F8F2",
+      "parameter": "#F8F8F2",
+      "constant": "#FFB86C",
+      "namespace": "#8BE9FD",
+      "builtin": "#8BE9FD",
+      "operator": "#FF79C6",
+      "tag": "#8BE9FD",
+      "attribute": "#8BE9FD",
+      "escape": "#F1FA8C",
+      "macro": "#50FA7B"
     },
     "ansi": {
       "black": "#21222C",
