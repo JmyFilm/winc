@@ -1,0 +1,19 @@
+{
+  "$schema": "https://winc.si/schema/plugin.schema.json",
+  "manifestVersion": 1,
+  "type": "declarative",
+  "id": "dracula.theme",
+  "name": "Dracula Theme",
+  "version": "1.2.0",
+  "winc": ">=0.4.0",
+  "license": "MIT",
+  "description": "Dracula Theme for Winc.",
+  "categories": [
+    "themes"
+  ],
+  "contributes": {
+    "themes": [
+      "themes/dracula.json"
+    ]
+  }
+}

@@ -3,6 +3,7 @@
   "base": "winc-night",
   "dark": true,
   "tintedTab": true,
+  "tintedRows": true,
   "colors": {
     "frame": "#3A3D4C",
     "card": "#282A36",
@@ -30,6 +31,15 @@
       "modified": "#8BE9FD",
       "added": "#69FF94",
       "deleted": "#FF6E6E"
+    },
+    "find": {
+      "match": "#6272A4",
+      "current": "#BD93F9dd",
+      "ruler": "#BD93F9"
+    },
+    "editor": {
+      "currentLine": "#44475A",
+      "occurrence": "#44475A"
     },
     "syntax": {
       "text": "#F8F8F2",
