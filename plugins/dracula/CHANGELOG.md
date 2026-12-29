@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1
+
+- Change plugin ID to `jmyfilm.dracula`.
+
 ## 1.2.0
 
 - Package Dracula theme as a Winc v1 declarative plugin under `plugins/dracula`.
